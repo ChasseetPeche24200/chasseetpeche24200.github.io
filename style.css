@@ -114,3 +114,16 @@ textarea{min-height:110px;resize:vertical}
 .hint{font-size:14px;color:var(--muted);margin:4px 0 0}
 .setup{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:16px;margin:16px 0}
 .topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0}
+.promo-sec{background:linear-gradient(180deg,var(--surface),var(--bg));padding:40px 0}
+.promo{background:var(--surface);border:2px solid var(--stone);border-radius:8px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.promo+.promo{margin-top:24px}
+.promo-img{width:100%;height:auto;display:block;background:#fff}
+.promo-body{display:grid;grid-template-columns:1fr;gap:20px;padding:20px}
+@media (min-width:760px){.promo-body{grid-template-columns:1fr 300px;padding:24px 28px}}
+.promo-tag{display:inline-block;background:#B3261E;color:#fff;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:5px 11px;border-radius:999px;margin-bottom:10px}
+.promo h3{font-size:clamp(22px,3.6vw,30px);margin-bottom:8px}
+.promo .facts{margin:12px 0 0}
+.promo-side{display:flex;flex-direction:column;gap:10px;justify-content:center}
+.promo-side .btn{text-align:center}
+.promo-price{font-family:Bitter,Georgia,serif;font-weight:800;font-size:46px;line-height:1;color:#B3261E}
+@media (prefers-color-scheme:dark){.promo-price{color:#F28B82}.promo-img{background:#000}}

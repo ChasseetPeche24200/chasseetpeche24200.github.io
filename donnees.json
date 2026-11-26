@@ -91,5 +91,19 @@
       "sold": false,
       "date": "2026-11-12"
     }
+  ],
+  "promos": [
+    {
+      "id": "noel-whisper",
+      "tag": "Promo de Noël",
+      "title": "Pack Gamo Whisper Maxxim IGT 4,5 mm",
+      "price": "229",
+      "category": "D",
+      "caliber": "4,5 mm",
+      "power": "19,9 joules",
+      "description": "Carabine à air comprimé Gamo Whisper Maxxim IGT, calibre 4,5 mm, avec lunette 4x32.\nLe pack comprend aussi 250 plombs Gamo Pro Magnum et une boîte de 100 cibles.\nUne idée de cadeau idéale pour Noël.",
+      "image": "promo-noel-whisper.jpg",
+      "imageAlt": "Pack 304 Gamo Whisper Maxxim IGT avec lunette 4x32, 250 plombs Pro Magnum et 100 cibles, 19,9 joules"
+    }
   ]
 }
