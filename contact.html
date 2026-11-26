@@ -6,13 +6,13 @@
 <link rel="apple-touch-icon" href="images/logo-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head><body><div id="root"></div>
 <script src="common.js"></script>
 <script>
 var DATA={shop:{address:'130 avenue Joséphine Baker, Centre commercial Pré de Cordy',city:'24200 Sarlat-la-Canéda',phone:'05 53 29 55 89',email:'scpfaujanet@orange.fr',services:[]},listings:[]};
 var params=new URLSearchParams(location.search),about=params.get('annonce')||'';
-function listing(){return (DATA.listings||[]).concat((DATA.promos||[]).map(function(p){var c={};for(var k in p)c[k]=p[k];c.promo=true;return c})).filter(function(l){return l.id===about})[0]}
+function listing(){return (DATA.listings||[]).concat((DATA.promos||[]).filter(function(p){return !p.until||new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())<=p.until}).map(function(p){var c={};for(var k in p)c[k]=p[k];c.promo=true;return c})).filter(function(l){return l.id===about})[0]}
 function render(){var s=DATA.shop,l=listing(),q=encodeURIComponent('Sarlat Chasse Pêche '+(s.address||'')+' '+s.city),tel=(s.phone||'').replace(/\s/g,'');
 document.getElementById('root').innerHTML=
 '<nav class="topnav"><div class="wrap"><a class="brand" href="./"><img src="images/logo-64.png" alt="" width="40" height="40"><span>Sarlat Chasse <em>&amp;</em> Pêche</span></a><div class="navlinks"><a href="./#occasions">Occasions</a><a href="./#infos">Horaires</a><a href="contact.html" aria-current="page">Contact</a>'+(tel?'<a class="call" href="tel:'+esc(tel)+'">Appeler</a>':'')+'</div></div></nav>'+

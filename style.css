@@ -127,3 +127,4 @@ textarea{min-height:110px;resize:vertical}
 .promo-side .btn{text-align:center}
 .promo-price{font-family:Bitter,Georgia,serif;font-weight:800;font-size:46px;line-height:1;color:#B3261E}
 @media (prefers-color-scheme:dark){.promo-price{color:#F28B82}.promo-img{background:#000}}
+.promo-until{margin:0;font-weight:600;color:var(--muted);font-size:15px}
